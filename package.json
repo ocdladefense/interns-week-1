@@ -1,0 +1,25 @@
+{
+  "name": "ocdlalocationexercise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "babel-build": "babel src/ --out-dir dist/babel --source-maps"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.18.10",
+    "@babel/core": "^7.27.1",
+    "@babel/preset-env": "^7.27.2",
+    "@babel/preset-react": "^7.24.7",
+    "babel-plugin-module-resolver": "^5.0.3"
+  },
+  "dependencies": {
+    "@local/jsx": "file:dev_modules/@local/jsx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alkandrana/OCDLAExercises.git"
+  },
+  "private": true
+}
